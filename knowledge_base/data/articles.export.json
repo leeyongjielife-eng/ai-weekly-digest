@@ -1,5 +1,363 @@
 [
   {
+    "id": "art_e219ea6f8fe83836",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+    "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+    "author": "Kiyani",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-28T21:00:32+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_4385c896e4c374da",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives",
+    "title": "🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-23T16:01:48+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_89be47622d1f2155",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+    "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-11-24T04:14:16+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_bee434900b5ec6c4",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+    "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-11-25T04:29:07+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_0b260d07579db847",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+    "title": "Three LLM inflection points in twelve months",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-11-24T23:02:07+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_0fdd3b5be4ad5d7c",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/openclaw-for-executives-automate",
+    "title": "OpenClaw for executives: Automate every 1% annoyance | Ankit Maheshwari (Innovaccer)",
+    "author": "Claire Vo",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-23T13:04:43+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_fb19c642f1b75584",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+    "author": "Jagmeet Singh",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-11-25T20:03:27+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_e59fe8be067f4ab6",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Nov/23/ladybird/",
+    "title": "Ladybird's first alpha release",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-11-23T21:46:35+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_a9bc069d7df21121",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://blog.cloudflare.com/search-for-agents/",
+    "title": "Introducing Search for Agents",
+    "author": "Nelson Duarte",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-11-25T14:00:00+00:00",
+    "summary_zh": "Cloudflare推出了“Search for Agents”服务，它能自动抓取、索引网站内容，并为AI Agent提供可发现的搜索API，使得Agent无需人工搭建检索基础设施，即可在网站上进行关键词或自然语言查询。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "Agent 与自动化",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "Agent 与自动化",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "Cloudflare的Search for Agents服务通过一键开启的方式，自动为网站建立AI搜索索引，使得AI Agent无需自行搭建复杂检索基础设施，即可通过关键词或自然语言查询网站内容，极大地简化了Agent获取特定站点信息的流程。",
+      "该服务在网站页面元数据中（如HTML的`<meta>`或Markdown的YAML front matter）嵌入搜索API的指令和端点，实现了Agent对网站搜索功能的自动发现和智能调用，优化了Agent的信息检索工作流设计。",
+      "Search for Agents原生支持IETF Proposed Standard HTTP QUERY方法，允许Agent在请求体中安全、幂等地发送搜索条件，这体现了为AI交互优化Web协议栈的最新趋势和实践。"
+    ]
+  },
+  {
+    "id": "art_2eed9ed8727a7ff5",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
+    "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
+    "author": "Jack Clark",
+    "source": "Import AI",
+    "source_type": "其他",
+    "published_at": "2026-11-23T14:11:17+00:00",
+    "summary_zh": "本期Import AI介绍了中国研究人员利用AI优化华为芯片内核性能的AscendGYM基准，Lawrence Livermore国家实验室评估AI在科学实验中表达不确定性的能力，以及Noeri公司提出通过多元智能打破现有AI模型垄断的愿景。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "Agent 与自动化",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "Agent 与自动化",
+      "Import AI"
+    ],
+    "key_points": [
+      "中国研究人员开发的AscendGYM基准测试显示，AI模型（如Opus 5和GPT-5.6）能有效优化华为NPU芯片的内核性能，这对于利用AI提升硬件效率和应对出口管制至关重要。",
+      "Lawrence Livermore国家实验室的研究表明，只有顶级的AI模型（如GPT-6 Astra和Claude Fable 5.2）能在科学实验中可靠地表达不确定性并展现出对科学方法的自主怀疑，预示着AI驱动科学的新时代。",
+      "斯坦福教授创立的AI公司Noeri旨在通过“多元智能”策略，即利用众多基于专有数据的、持续学习的、通过智能体编排的小型专业AI，以更低成本超越现有前沿模型，挑战当前大型模型的垄断格局。"
+    ]
+  },
+  {
+    "id": "art_7d5c43e3274406d0",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "title": "How to choose the next safe step in application modernization",
+    "author": "Sam Quakenbush",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-11-25T15:00:00+00:00",
+    "summary_zh": "本文介绍了一种基于证据的、可重复的应用现代化方法，指导如何评估遗留应用、选择安全的现代化步骤，并展示了如何将该流程编码为GitHub Copilot Agent技能以实现自动化。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "Agent 与自动化",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "Agent 与自动化",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "在应用现代化前，应建立详细的证据清单，涵盖清单文件、运行时依赖、外部契约和已终止生命周期的依赖等，并通过记录不确定性来确保决策基于事实而非猜测。",
+      "采用最小化干扰的现代化策略，按照保留、升级、替换、封装、重写的优先级选择方案，并要求有明确证据支持选择更具破坏性的选项，以控制风险和成本。",
+      "通过时间盒限制的可行性检查来判断旧组件是否能运行并产生验证证据，并根据可用的回归保护强度（L0-L4）明确可达到的安全级别，以诚实地评估和沟通项目风险。",
+      "可将应用现代化流程编码为GitHub Copilot Agent技能，以自动化识别、评估和决策，同时保留人类专家对架构判断力的核心作用，提升效率和可扩展性。"
+    ]
+  },
+  {
+    "id": "art_3063f177323d0010",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+    "author": "Basil Chatha",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-11-26T23:02:48+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_b81da0547893b262",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+    "author": "Amanda Silberling",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-11-26T16:00:00+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_009f6ae1480ffed7",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
+    "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+    "author": "Claire Vo",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-25T13:04:21+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_5149a89ab6141197",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+    "title": "Coding is solved—now what do we do? | Simon Willison",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-29T13:31:32+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_dd05f6b63cb65485",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-11-28T17:45:40+00:00",
+    "summary_zh": "本文指出，2026年下半年出现的最新大型语言模型（LLMs）在视觉推理和创意设计方面表现出色，通过生成代码（如SVG、HTML等）来创建图像，这比专用图像模型直接输出位图更具实用性，因为代码生成的图像易于编辑和迭代。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Simon Willison"
+    ],
+    "key_points": [
+      "代码驱动的AI图像生成提供卓越的可编辑性和一致性，优于直接输出位图的AI图像模型，因为它允许用户或模型通过代码直接修改或分层操作图像元素，这对于迭代设计和精细调整至关重要。",
+      "最新一代LLMs（如Gemini 4 Neon、Claude Opus 5.5、GPT-6 Astra）已能通过编写代码实现高质量的2D和3D设计及游戏资产创建，这表明LLMs在视觉设计领域的应用潜力远超传统认知。",
+      "这一趋势体现了AI领域的“苦涩教训”：通用型LLMs在不断提升能力后，能够通过生成设计代码来解决此前看似需要专业图像模型才能解决的问题，对AI产品和商业策略产生了深远影响（例如Anthropic的Claude Design）。",
+      "代码驱动的图像生成适用于广泛的应用场景，包括解释性图表、可编辑海报设计、UI组件、数据可视化及游戏资产，其核心优势在于能够生成可编程的图像文件（如SVG、HTML、Blender脚本等），为AI辅助创作提供了更强大的控制力与灵活性。"
+    ]
+  },
+  {
+    "id": "art_61ee60a9181a882f",
+    "email_received_at": "2026-11-30T16:35:31+08:00",
+    "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "author": "Anthony Ha",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-11-28T20:45:00+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
     "id": "art_00463851c0c232e2",
     "email_received_at": "2026-11-23T15:48:48+08:00",
     "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-handling-context",
