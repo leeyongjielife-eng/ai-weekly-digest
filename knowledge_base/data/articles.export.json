@@ -1,5 +1,435 @@
 [
   {
+    "id": "art_a6af59a118bb8dc4",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+    "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+    "author": "Kiyani",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-05T17:02:08+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_f9ea762ec3f129bf",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
+    "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-30T16:02:00+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_28dabc43588392fb",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "title": "datasette-llm 0.2a0",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-05T23:12:52+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_4b7a3d5c885b7ca6",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-03T06:03:43+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_2a85c7e34ed3dd7f",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "author": "Jagmeet Singh",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-06T21:42:49+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_ee4f4765ef2148cf",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+    "title": "The Organizational AI Gap",
+    "author": "Ethan Mollick",
+    "source": "Ethan Mollick",
+    "source_type": "其他",
+    "published_at": "2026-11-30T22:03:20+00:00",
+    "summary_zh": "文章指出，尽管AI能力正在飞速提升（例如数学突破），但企业普遍面临“组织AI鸿沟”——AI目前仍是单人工具，导致少数人效率大增的同时引发了严重的组织摩擦与政治内战。作者基于双维度（参与者与工具、维持与颠覆）提出了多人群组应用的四象限框架，探讨了AI作为团队成员和共享技能等模式面临的社会动力学挑战与应对思路。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Ethan Mollick"
+    ],
+    "key_points": [
+      "企业内部正面临严重的组织AI鸿沟：少数微型团队利用AI实现了十倍到百倍的生产力飞跃，却因缺乏多人群组协作机制而引发了政治内战与协调难题。",
+      "AI本质上仍是一项“单人技术”，当1万名员工各自拥有强力AI账号时，并不会自动转化为组织整体优势。",
+      "AI作为团队成员（如接入Slack频道）时存在明显痛点，因为它们无法像人类一样精准理解复杂的组织层级、潜规则和社会互动，容易引发冲突、越权或信任危机。",
+      "基于技能库的共享工具模式（AI作为基础设施）需要组织建立专门的管理机制（如领导层、实验室与大众群体的协同），以避免技能泛滥或流于形式并形成真正的竞争优势。"
+    ]
+  },
+  {
+    "id": "art_992686e9c7cda3b9",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "title": "Quoting Matthew Prince",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-03T05:06:41+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_bf01440d21fc771b",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "author": "Jonathan Evans",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-11-30T16:00:00+00:00",
+    "summary_zh": "本文介绍了 GitHub 私有漏洞报告（PVR）功能在 2026 年的最新采用数据与趋势，分析了漏洞报告数量激增带来的维护挑战及开源社区的安全响应现状。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "2026 年 1 月至 8 月期间，安全研究人员在 GitHub 上提交了超过 8.5 万份私有漏洞报告，达到 2025 年全年总数的 8 倍以上。",
+      "PVR 的启用率与仓库的 Star 数量高度相关，Star 超过 1 万的仓库中已有超过三分之一启用了私有漏洞报告功能。",
+      "尽管维护者处理的漏洞 triage 决策数量创新高，但由于报告激增，待处理的积压报告在规模和占比上均有所上升。"
+    ]
+  },
+  {
+    "id": "art_2095bf3e0f1c4325",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "title": "Post-quantum cryptography is still safe",
+    "author": "Bas Westerbaan",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-01T01:04:14+00:00",
+    "summary_zh": "Anthropic 近期发表了关于基于格的密码学（ML-KEM 和 ML-DSA）的理论数学论文。Cloudflare 评估认为该研究属于纯理论探讨，所需的量子硬件和计算资源在现实中（甚至在银河系内）并不具备，因此当前的后量子密码学仍然是安全可靠的。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "Anthropic 的研究探讨了用于解决 ML-KEM 和 ML-DSA 背后困难问题（Module-LWE 和 Module-SIS）的新量子算法，但由于缺乏硬件支持和计算复杂度呈天文数字级别，该攻击在现实中不可行。",
+      "AI 辅助研究能够加速密码分析，连接不同研究社群的知识，帮助行业更快发现并解决潜在风险，但这并不改变密码系统本身的根本安全性。",
+      "Cloudflare 基于自身风险评估与行业共识，已将全面过渡到后量子密码学的计划时间表从 2029 年提前至 2027 年，目前其 73% 的人类流量已受到后量子加密保护。"
+    ]
+  },
+  {
+    "id": "art_30dcb36e482c6904",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "author": "Anthony Ha",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-05T20:22:40+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_9e8011fe699f187b",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+    "author": "Latent.Space",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-06T05:37:01+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_84fdaa7ff5403b19",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
+    "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
+    "author": "Claire Vo",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-11-30T13:04:13+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_b972b6e5c46914ab",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "author": "Timothée Defoin",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-11-30T17:30:00+00:00",
+    "summary_zh": "本文介绍了GitHub Copilot代码审查如何通过组合多个小型、独立的AI审查员来提升bug检出率并降低噪音。文章探讨了混合不同模型以弥补盲点的方法，以及使用投票和智能体聚合来生成连贯审查结果的策略。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "在固定成本下，并行运行多个较小、独立的AI审查员，其综合检出率通常优于单个更强大的模型。",
+      "结合来自不同模型家族的互补模型可以克服单一模型的训练偏差和盲点，有效提升关键bug的检出率。",
+      "采用投票机制和智能体聚合（Agentic Aggregation）策略，可以对多个审查员的发现进行去重、过滤误报并生成连贯的最终审查结果。"
+    ]
+  },
+  {
+    "id": "art_9c2a900d50a2f11e",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "title": "LLM UI Smells & How to Avoid Them",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-07T05:33:18+00:00",
+    "summary_zh": "本文介绍了在利用 Claude 等 LLM 辅助进行 UI 设计时常遇到的典型“气味”（模式化特征），并推荐了一个可供 AI 代理审计使用的清单，帮助开发者识别和消除这些痕迹。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Simon Willison"
+    ],
+    "key_points": [
+      "AI 生成的 UI 往往带有可识别的特征，例如等宽字体的“眉标”、不必要的上下文泄露、圆角边框卡片嵌套以及充满焦虑感的创业公司风格文案。",
+      "Taylor Finley 收集整理了一份包含这些 UI 设计“气味”的 Gist 清单，可用于输入给 AI 代理来执行审计和修复任务。",
+      "将该审计清单应用到实际项目中，确实能帮助开发者发现并清除尚未处理的 AI 设计痕迹。"
+    ]
+  },
+  {
+    "id": "art_baa46e3bd8cd3dcc",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+    "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-06T13:31:28+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_b3cc91b365aa6a3c",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+    "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+    "author": "Basil Chatha",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-04T19:48:56+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_6867b7be97907fe8",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+    "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "author": "Jack Clark",
+    "source": "Import AI",
+    "source_type": "其他",
+    "published_at": "2026-11-30T13:31:36+00:00",
+    "summary_zh": "本期 Import AI 介绍了多项前沿进展，包括用于评估机器人操作能力的 WorldLeague 基准测试、检验大模型进行材料科学实验能力的 MatScope 测试，以及谷歌利用图基础模型实现数据中心自愈的 HardwareDx 系统。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Import AI"
+    ],
+    "key_points": [
+      "WorldLeague 机器人基准测试表明，当前顶级专有模型（如 Claude 和 GPT 系列）在模拟机器人任务中的成功率最高约 21%，但在长链条任务和物理世界交互中仍面临挑战。",
+      "MatScope 测试显示，尽管大模型在狭窄的科学计算上表现出色，但在自主进行材料科学实验时，仍难以串联任务、从失败中恢复以及根据新实验数据稳定更新预测。",
+      "谷歌开源并部署的 HardwareDx 采用图基础模型进行自动化数据中心维护，利用传感器和文本特征诊断硬件故障，在 GPU/TPU 集群上将生产停机时间减少了 16% 至 18%。"
+    ]
+  },
+  {
+    "id": "art_a631707a165c2178",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "author": "Pierre Tempel",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-02T18:30:34+00:00",
+    "summary_zh": "本文探讨了在AI生成代码加速软件开发的同时，如何通过结合静态分析和AI安全扫描工具在开发全流程中保障代码安全性。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "AI生成代码虽然提升了开发速度，但容易引入诸如SQL注入等安全隐患或逻辑漏洞，亟需在全流程中嵌入安全审查。",
+      "开发者可以在本地使用Copilot运行安全审查（如 /security-review），在提交Pull Request前对本地更改进行快速检查和修复。",
+      "GitHub结合了高精度的CodeQL静态分析与AI智能扫描，能够覆盖更多编程语言及复杂的业务逻辑漏洞。",
+      "通过在默认分支上运行AI扫描以及针对重大发布使用深度扫描（Deep Scan），可以有效排查历史代码中的潜在安全风险。"
+    ]
+  },
+  {
+    "id": "art_b1a544f2fdbeb24f",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
+    "title": "Be brief. Be brilliant. Be gone.",
+    "author": "Yue Zhao",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-01T14:03:50+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_5a04c1dedaceb89b",
+    "email_received_at": "2026-12-07T16:25:39+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "author": "Anthony Ha",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-06T20:29:22+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
     "id": "art_e219ea6f8fe83836",
     "email_received_at": "2026-11-30T16:35:31+08:00",
     "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
