@@ -1,5 +1,462 @@
 [
   {
+    "id": "art_e883bbcc7470c36c",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
+    "title": "🧠 Community Wisdom: Feeling underwater after a promotion to director, recruiting B2B research participants, posting about a layoff on LinkedIn, and more",
+    "author": "Kiyani",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-12T16:54:41+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_0e7b1aa560883708",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches",
+    "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-07T16:01:47+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_0fc82d38e312d9f8",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-09T04:01:29+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_319eda35164f606a",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-12T04:30:34+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_21e50d90d7ee5b05",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "title": "Update on the May 2026 GitHub security incident",
+    "author": "Alexis Wales",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-10T22:01:44+00:00",
+    "summary_zh": "GitHub 发布了关于 2026 年 5 月安全事件的完整更新，详细说明了攻击者如何通过受污染的第三方 VS Code 扩展窃取员工令牌、导致内部仓库和敏感信息外泄，并公布了事件的根本原因、影响范围及后续应对措施。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "攻击者通过针对 Nx 生态系统的供应链攻击，在 Visual Studio Marketplace 发布了包含恶意代码的 VS Code 扩展（Nx Console v18.95.0），从而窃取了 GitHub 员工的 GitHub CLI OAuth 令牌。",
+      "攻击者利用被盗令牌及获取的凭据，下载了约 4,300 个 GitHub 内部私有仓库，并在 11 个内部仓库中运行未经授权的 GitHub Actions 工作流以提取密钥。",
+      "GitHub 的自动化检测系统和数字诱饵（Canary tokens）成功触发警报，促使安全团队迅速介入并撤销了相关受损凭据。",
+      "调查确认没有客户托管的生产环境、组织、仓库或其中的数据受到本次事件的影响。"
+    ]
+  },
+  {
+    "id": "art_2037633f5f801cbe",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+    "title": "The management training you never got",
+    "author": "Johnathan Nightingale",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-08T14:31:17+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_a09bb12f9ff0c34f",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://blog.cloudflare.com/new-security-audit-skill/",
+    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+    "author": "Dan Jones",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-09T20:27:24+00:00",
+    "summary_zh": "Cloudflare 开源了其升级版的 security-audit 技能（实质为一个由代码驱动的漏洞扫描 harness），它能够在各种现代前沿模型上运行，帮助团队在代码库中自动化检测和分析安全漏洞。新版本通过脚本规划、代码拆分、多轮交叉审查以及自动化校验来代替纯粹依赖提示词的旧方式，从而显著提高了检测准确率和一致性。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "Agent 与自动化",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "Agent 与自动化",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "随着 AI 辅助编程的普及以及攻击者自动化利用漏洞能力的提升，过去因“有防火墙保护”、“需要管理员权限”或“调用方可信”而被搁置的低危漏洞或防御假设正在失效，修复时应着眼于消除底层的不变式违背（invariant）。",
+      "新版安全审计工具改变了纯靠 Agent 自主发挥的架构，转而将核心控制逻辑交由脚本处理（负责规划、代码切片、多轮审查、结果校验与威胁链合并），模型仅负责具体的代码审查与逻辑判断，从而大幅减少模型 hallucination 并保证稳定性。",
+      "该工具的漏洞知识库来源于三个方面：Cloudflare 自身数千条漏洞与事件记录、两年来的公开披露/CVE/HackerOne 报告（整理为近500个漏洞类目），以及包含90个开源项目共451个案例的基准测试集。",
+      "在针对历史真实漏洞的盲测中，该工具在多个代码库上单次运行成本约为19美元/仓库，能高效识别出其他开源工具遗漏的复杂漏洞，且两次重复运行的结果一致性达到近90%。"
+    ]
+  },
+  {
+    "id": "art_2facd0b0efac0786",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://blog.cloudflare.com/open-sourcing-infire/",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "author": "Sven Sauleau",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-11T14:00:00+00:00",
+    "summary_zh": "Cloudflare 宣布开源用 Rust 编写的高性能推理引擎 Infire，并分享了在支持 Llama 4 和 Kimi 模型、优化 GPU 内核以及实现预填充与解码分离（PD Disaggregation）架构方面的技术经验。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "使用 Rust 编写自定义推理引擎可以为批处理、内存管理和 CUDA 内核提供更高控制力，从而实现更高的每 GPU 吞吐量。",
+      "Infire 针对 Kimi K2.7 Code 模型在 8x H200 GPU 环境下进行了优化，在专注于较高并发级别时，其预填充和解码吞吐量分别比 SGLang 0.5.18 快约 44% 和 14%。",
+      "采用预填充/解码分离（PD Disaggregation）架构将计算密集型的预填充阶段与内存带宽受限的解码阶段物理分离，可将 p90 每 token 延迟降低约 3 倍。",
+      "Infire 借助 Mooncake 的 Transfer Engine 实现了通过 RDMA 直接在预填充与解码服务器的 GPU 内存之间传输 KV 缓存，避免了 CPU 内存的中转，并使用 FP8 将缓存大小和传输时间减半。"
+    ]
+  },
+  {
+    "id": "art_70b5f85577803d02",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://blog.cloudflare.com/ai-discovery/",
+    "title": "Making sites using Cloudflare easier to find",
+    "author": "Lara Cohen",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-08T19:06:08+00:00",
+    "summary_zh": "Cloudflare 宣布自 2027 年 1 月 15 日起，将面向全网所有套餐默认启用“分享网站和页面洞察”功能，帮助搜索引擎和 AI 服务更容易发现未被常规链接覆盖的小型或特定网页。该功能仅共享页面的元数据和访问情况，不涉及具体页面内容、个人隐私或破坏现有的安全与屏蔽规则。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "Cloudflare 将利用网络流量洞察（如页面是否存在、是否加载成功及更新状态），帮助 AI 助手和搜索引擎发现数亿个由于缺乏外链而难以被传统爬虫抓取的网页。",
+      "默认启用的“Share site and page insights”功能仅提供聚合流量与页面状态数据，绝不泄露具体文本内容、图片或访客的 IP 与 Cookie 等隐私信息。",
+      "现有的 WAF 规则、机器人管理策略（包括 AI 爬虫控制）在共享洞察时依然完全有效，用户也可以随时在控制面板中一键关闭该功能。",
+      "通过提前向搜索和 AI 服务告知页面是否发生变更或失效，该功能可以大幅减少爬虫的冗余请求，从而降低网站服务器的无效流量开销。"
+    ]
+  },
+  {
+    "id": "art_19da22fe1ca90469",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "author": "Sarah Perez",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-10T16:39:55+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_a7a2448a125d9c40",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://latent.space/p/lovable/",
+    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+    "author": "Latent.Space",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-10T21:51:50+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_7d9bd49f7a3238b9",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+    "author": "Anthony Ha",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-13T21:51:05+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_91c78784028e119c",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+    "author": "Claire Vo",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-11T19:15:38+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_a35bac6685abbc36",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://latent.space/p/time-travel/",
+    "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+    "author": "Richard MacManus",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-08T15:00:00+00:00",
+    "summary_zh": "本文介绍了多家AI搜索与基础设施公司（如Parallel、Perplexity、Exa和Epochal）推出的“网页时间旅行”工具，探讨了如何利用历史网页数据和时间截断（time-bound）搜索对AI模型进行后训练，以提升其预测未来事件和决策的能力。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Latent Space"
+    ],
+    "key_points": [
+      "Parallel、Perplexity、Exa和Epochal等公司推出了“点对点时间网页搜索（point-in-time web search）”工具，允许代理（agents）在历史某个特定日期的网络环境中搜索和浏览，将网络转化为可验证的强化学习环境。",
+      "通过利用历史网页数据结合特定日期的截断，研究人员可以有效防止模型在后训练（post-training）预测任务中发生“奖励窃取（reward hacking）”，从而提升大模型在预测未来的能力。",
+      "市场竞争推动了相关API的快速落地，如Parallel的Lookback、Perplexity的Time Machine和Exa的Snapshot，它们正在被广泛应用于金融预测市场及消费者行为研究等商业场景。"
+    ]
+  },
+  {
+    "id": "art_94c128653694baf8",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+    "author": "Claire Vo",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-09T13:02:44+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_448c1ad557ea839c",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "author": "Anthony Ha",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-12T20:50:56+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_e778e8e8502a35e8",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-13T22:16:51+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_ba4a52074ba01104",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "title": "GPT-6.3 Astra",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-11T22:30:41+00:00",
+    "summary_zh": "Simon Willison 介绍了 OpenAI 的旗舰模型 GPT-6.3 Astra，其在基准测试中表现优异且具有极高的成本效益。该模型支持直接输入音频、基于工具的视频理解以及长达 24 小时的持久推理模式。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "模型与平台",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "模型与平台",
+      "Simon Willison"
+    ],
+    "key_points": [
+      "GPT-6.3 Astra 在 Terminal-Bench 4.1 上的得分超过 Gemini 4 Neon 和 Claude Fable 5.2，且每项任务的成本显著低于 Fable 5.2。",
+      "OpenAI 将 ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 使用额度提升了 3 倍，API 服务的标准和快速模式速度提升了 25%。",
+      "Responses API 支持直接发送音频、通过视频理解工具处理录音（如按需提取特定帧），以及支持长达 24 小时的持久推理模式。"
+    ]
+  },
+  {
+    "id": "art_a0bc238f53fc8d13",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "author": "GitHub Staff",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-07T16:54:29+00:00",
+    "summary_zh": "GitHub 推出了 Copilot Fusion，这是一款在 Artificial Analysis 编码代理指数中排名第一的智能编码代理。它通过在每一轮任务中动态选择合适的模型、工作流程和推理强度，在大幅降低成本的同时实现了更高的任务解决率。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "Copilot Fusion 针对长流程的编码任务采用动态工作流程（如 Single、Cascade 和 Critique），在常规步骤使用高效模型，在关键步骤调用最强模型，从而兼顾了任务成功率与成本控制。",
+      "为解决多模型切换带来的提示词缓存失效问题，Copilot Fusion 采用“单个根模型拥有会话”的设计，通过保持缓存稳定性将缓存命中率提升至 95%。",
+      "系统支持 Standard、High 和 Max 三个努力程度级别，用户可根据任务复杂度（如日常修复、功能开发或大型重构）自由选择，同时系统会在每轮自动平衡成本与性能。"
+    ]
+  },
+  {
+    "id": "art_38e0dd9c82311e46",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-13T13:31:59+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_8c408ba7c6bff167",
+    "email_received_at": "2026-12-14T22:21:27+08:00",
+    "canonical_url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+    "title": "12 years of the GitHub Security Bug Bounty program",
+    "author": "Shilpa Kumari",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-09T17:01:50+00:00",
+    "summary_zh": "本文回顾了 GitHub 安全漏洞赏金计划运行 12 年以来的重要成果与 2026 年的重大变革，包括创纪录的赏金支出、应对 AI 辅助研究带来的提交量激增，以及项目重组和 VIP 计划的升级。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "GitHub 在 2026 年（1月至11月底）发放了 967,280 美元的赏金，并收到了超过 4,100 份提交，其中 AI 辅助研究的兴起推动提交量比 2025 年增长了 119% 以上。",
+      "Wiz 研究团队因报告了一个影响 github.com 及企业版的严重远程代码执行漏洞（CVE-2026-3854），获得了 GitHub 历史上最高的单笔 100,000 美元赏金。",
+      "面对 AI 时代带来的大量未经验证或理论性质的提交，GitHub 提高了报告质量门槛，强调研究人员需对发现进行验证并展示真实安全影响。",
+      "GitHub 对漏洞赏金计划进行了重组，重新聚焦 VIP 项目，推出了新的薪酬标准，并在功能发布前邀请 VIP 研究人员参与私有安全测试。"
+    ]
+  },
+  {
     "id": "art_a6af59a118bb8dc4",
     "email_received_at": "2026-12-07T16:25:39+08:00",
     "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
