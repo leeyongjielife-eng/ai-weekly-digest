@@ -1,5 +1,423 @@
 [
   {
+    "id": "art_90b3c1c63b3e1fdf",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+    "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+    "author": "Kiyani",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-19T16:10:03+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_eb351e2a25903df0",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+    "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-14T16:01:57+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_34e35f141d9f4f95",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://latent.space/p/ainews-gpt-live-1-2/",
+    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-19T06:17:33+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Latent Space"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_33fc79bcfaded0d3",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+    "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-17T08:45:17+00:00",
+    "summary_zh": "本文介绍了谷歌与Wiz联合开发的网络安全模型Gemini Titanium，该模型专注于漏洞发现、渗透测试、恶意软件逆向及AI红蓝对抗。此外，文章还汇总了Gemini Live、Meta Muse Video 2及Perplexity多Agent开源模型等多款近期前沿AI产品的发布与评测数据。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Latent Space"
+    ],
+    "key_points": [
+      "谷歌推出的网络安全模型 Gemini Titanium 专为漏洞发现、自动化修补、渗透测试和恶意软件逆向设计，在 ExploitBench PLUS 和 CWE-Bench v2 等基准测试中表现优异。",
+      "Gemini Titanium 的访问权限目前严格限制于经过审查的关键基础设施运营商、盟友政府及授权的安全红队（通过 Fairwind Beacon 层提供），API 定价为每百万输入 Token 6 美元、输出 Token 30 美元。",
+      "Meta 推出的 Muse Video 2 支持从文本、图像、音频等生成带有原生同步音频的 4-30 秒 720p 视频片段，在多个视频生成排行榜和竞技场中位居前列。",
+      "Perplexity 开源了异步多Agent RL研究模型 Hydra 1 Flash 及轻量级安全决策模型 Guardian 1 Decider，并在法律和财务基准测试中展现出色的零样本泛化能力。"
+    ]
+  },
+  {
+    "id": "art_93a2f522ecf6d4e9",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://latent.space/p/ainews-claude-conjectures/",
+    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+    "author": "swyx .ai",
+    "source": "Latent Space",
+    "source_type": "其他",
+    "published_at": "2026-12-18T03:39:31+00:00",
+    "summary_zh": "Anthropic 推出了 Claude Conjectures 项目，利用 AI 代理在公共基因组和蛋白质数据中生成了 230 万条研究线索，最终筛选出 270 个猜想，并提供高达 1 亿美元的资助供独立研究人员进行实验验证。同时，文章还汇总了 Mistral 5、Thinking Machines Lab Inkling 以及 Meta Muse 等多款近期发布的 AI 模型与多模态工具进展。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Latent Space"
+    ],
+    "key_points": [
+      "Anthropic 的 Claude Conjectures 项目通过 AI 代理从 230 万条研究线索中筛选出 270 个生物学猜想，展示了 AI 在科学发现漏斗中的规模化应用。",
+      "最新未发布的 Model 7 代理在性能上表现出显著优势，仅用 24 小时生成的顶级线索就超过了 100 个 Opus 5.5 代理。",
+      "该项目配套设立了高达 1 亿美元的资助计划（每项研究提供 12 万美元现金及 10 万美元 Claude 积分），支持全球高校和非营利机构独立验证这些猜想。",
+      "Mistral AI 推出了 Mistral 5 Nano 和 Flash 开源混合架构模型，支持 100 万上下文且在多项基准测试中表现优异。"
+    ]
+  },
+  {
+    "id": "art_e006ff0f05c8082c",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-20T22:50:17+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_02ad8e7066738cfb",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "author": "Oscar Chen",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-16T14:00:00+00:00",
+    "summary_zh": "Cloudflare 对其网络上的爬虫请求进行了大规模测量，发现高达三分之一的命名爬虫请求是冗余的。文章分析了冗余请求的分类（包括死循环、未变动内容、失效地址重复请求等）及其在搜索与训练爬虫中的差异。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "在 Cloudflare 网络中，命名爬虫有三分之一（32%）的请求是冗余的，其中包含高频死循环、内容未变动的重复抓取以及对已失效/拦截地址的再次请求。",
+      "搜索爬虫（包括 AI 驱动的搜索）产生冗余请求的概率约为训练爬虫的两倍，分别为约三分之一对 17%，因为搜索爬虫需要反复回访以保持索引更新。",
+      "冗余请求表现出高度集中性，例如在爬虫与网站的配对循环中，前 100 个配对贡献了全部循环重复的一半以上。",
+      "网页是爬虫冗余的难点，因为 79% 的网页请求会穿透到源站，且爬虫在重新访问前无法预知页面内容是否发生变化。"
+    ]
+  },
+  {
+    "id": "art_63d8af9cb5af2e27",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+    "title": "Small pipes could be a big business — if Autofac can automate it",
+    "author": "Tim Fernholz",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-17T19:30:32+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_c67c8d9b0a496c7d",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "title": "Quoting Maciej Cegłowski",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-19T21:53:24+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_e80cb4a54bf6eb10",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+    "title": "Quoting Hang Xu",
+    "author": "Simon Willison",
+    "source": "Simon Willison",
+    "source_type": "其他",
+    "published_at": "2026-12-18T08:03:51+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Simon Willison"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_dee0a60b25195ed2",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "author": "Anthony Ha",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-19T20:05:57+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_19a6b5fb8cba925f",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "author": "Jagmeet Singh",
+    "source": "TechCrunch AI",
+    "source_type": "其他",
+    "published_at": "2026-12-18T01:02:00+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "TechCrunch AI"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_1d39c9ee4e4d834d",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+    "title": "I want your feedback",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-15T20:02:30+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_8b3ae0f2ad6b9568",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "author": "Kay Venkatrajan",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-16T17:31:44+00:00",
+    "summary_zh": "本文介绍了如何使用评估（evals）来改进和优化 GitHub Copilot 的技能，涵盖了定义任务、确定成功标准以及创建评估的具体步骤。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "通过使用评估（evals）来检查 GitHub Copilot 技能在不同输入和模型下的执行结果，确保任务的每个部分都符合预期。",
+      "在构建技能和评估之前，需要明确任务描述、输入内容、期望输出以及具体的成功标准（例如必须包含项、不能猜测的信息等）。",
+      "可以通过与 Copilot 聊天或使用 GitHub Copilot Evals Canvas 来创建、运行和查看评估结果，并利用 AI 辅助对结果进行评判。"
+    ]
+  },
+  {
+    "id": "art_ef9e4bc38abeaba4",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+    "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+    "author": "Cami Williams",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-17T23:34:10+00:00",
+    "summary_zh": "本文总结了 GitHub Copilot Day 活动中的核心更新与常见问题，重点介绍了 GitHub Copilot Fusion 的多模型智能选择机制、执行模式及其在代码评审和自动化中的应用。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "GitHub Copilot Fusion 会根据任务需求（如推理、代码生成等）和用户选择的努力程度，实时评估模型健康状况并挑选最优模型或组合。",
+      "GitHub Copilot Fusion 采用单模型（Single）、级联（Cascade）和批判（Critique）三种执行模式来处理不同的开发任务。",
+      "企业管理员可对 GitHub Copilot Fusion 的可用模型池进行精细化管控，或将其设为默认模型，且该功能无需额外付费，仅按调用模型的标准费率计费。",
+      "自适应审查努力（Adaptive review effort）会根据代码库复杂度和风险自动调整审查级别，从而在保证深度的同时控制 AI 成本。"
+    ]
+  },
+  {
+    "id": "art_e1430ad15c8a9c93",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "author": "Felipe Oviedo",
+    "source": "GitHub AI & ML",
+    "source_type": "其他",
+    "published_at": "2026-12-15T16:00:00+00:00",
+    "summary_zh": "本文介绍了 GitHub Copilot Fusion 如何通过模型编排与优化在 Terminal-Bench 4.1 基准测试中实现前沿级别的编程性能，同时比当时的运行对手减少了约 41% 的能耗。文章分析了其通过智能调度不同模型和减少冗余输入/缓存 Token 来降低资源消耗的具体机制。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "AI 产品与工具",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "AI 产品与工具",
+      "GitHub AI & ML"
+    ],
+    "key_points": [
+      "Copilot Fusion 采用模型编排与协同模式（如 Cascade 模式），根据任务需求动态选择和调度不同模型，而非对所有任务使用单一模型。",
+      "在 Terminal-Bench 4.1 测试中，Copilot Fusion Max 的能耗比对比对象（Opus 5.5 Max with Claude Code）减少了约 41%，同时成功率更高。",
+      "其能耗降低的主要原因在于约三分之二来自高效的模型组合分工，其余则来自于通过优化减少了处理和读取的 Token 数量（尤其是缓存输入 Token）。"
+    ]
+  },
+  {
+    "id": "art_0dae96d6ef66b039",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+    "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+    "author": "Lenny Rachitsky",
+    "source": "Lenny Rachitsky",
+    "source_type": "其他",
+    "published_at": "2026-12-15T13:31:52+00:00",
+    "summary_zh": "待补全：缺少可复用的文章摘要，等待正文抓取或 AI 补齐。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "待人工确认",
+    "value_score": 3,
+    "content_status": "email_only",
+    "tags": [
+      "待人工确认",
+      "Lenny Rachitsky"
+    ],
+    "key_points": []
+  },
+  {
+    "id": "art_44f76aa0187c8dc9",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "author": "Emily Hancock",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-14T17:16:25+00:00",
+    "summary_zh": "Cloudflare 宣布更新其企业订阅协议（ESA）、自助订阅协议（SSA）及隐私政策，旨在适应 AI 驱动下高速演变的网络威胁环境，并更好地反映客户使用其按需付费开发服务的最新方式。更新内容增强了对网络数据（Network Data）定义和用途的透明度，同时简化了账单、测试版产品及全球合规条款。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "工程、基础设施与安全",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "工程、基础设施与安全",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "AI 加速了网络威胁与漏洞发现，Cloudflare 的威胁情报显示，AI 渗透测试和利用工具的每日请求自 9 月初以来增长了 6,000% 以上。",
+      "Cloudflare 更新了法律条款中对“网络数据（Network Data）”的定义与透明度，明确其包含技术构件（如 JA4 指纹）、DNS 数据、URL 以及威胁情报数据，用于实时防御。",
+      "协议更新反映了客户使用模式的转变，允许用户在无需固定订阅合同或人工沟通的情况下，按需灵活采用和扩展 Workers、R2 和 Workers AI 等基于使用量的开发服务。",
+      "隐私政策与协议进行了精简和重组，包括将处理客户数据的隐私承诺完全纳入数据处理附录（DPA），并为英国和欧盟用户提供按目的划分的法律依据表。"
+    ]
+  },
+  {
+    "id": "art_5b5a97fd8aed472f",
+    "email_received_at": "2026-12-21T13:49:09+08:00",
+    "canonical_url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "author": "Lai Yi Ohlsen",
+    "source": "Cloudflare AI",
+    "source_type": "其他",
+    "published_at": "2026-12-16T14:01:07+00:00",
+    "summary_zh": "本文总结了 Cloudflare Radar 发布的 2026 年度互联网流量与安全报告，回顾了全球重大新闻、体育赛事、选举及自然现象对网络流量的影响，并分析了自动化、AI 爬虫及加密技术的最新趋势。",
+    "why_it_matters": "历史兼容字段：当前阶段不生成。",
+    "primary_category": "研究、政策与行业趋势",
+    "value_score": 3,
+    "content_status": "complete",
+    "tags": [
+      "研究、政策与行业趋势",
+      "Cloudflare AI"
+    ],
+    "key_points": [
+      "2026年互联网请求中非人类流量首次超越人类，约有三分之二的 HTML 请求来自机器人，其中搜索爬虫和 AI 训练爬虫占比大幅上升。",
+      "在 AI 代理请求方面，Anthropic 的 Claude 在 2026 年下半年超越 ChatGPT，在第四季度占据了约 50% 的 AI 代理请求份额。",
+      "SpaceX 的 Starlink 在 114 个国家和地区跻身前五大互联网服务商，在 14 个国家成为最大的服务商，推动了偏远地区的网络连接。",
+      "网络安全与加密持续演进，73% 的 Cloudflare HTTPS 连接已受到后量子加密保护，IPv4 路由的 ROA 覆盖率显著提升。"
+    ]
+  },
+  {
     "id": "art_e883bbcc7470c36c",
     "email_received_at": "2026-12-14T22:21:27+08:00",
     "canonical_url": "https://www.lennysnewsletter.com/p/community-wisdom-feeling-underwater",
